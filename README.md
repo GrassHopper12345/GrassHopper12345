@@ -8,8 +8,16 @@ I build production-grade web applications with a background that spans software 
 
 ## 🔧 What I'm Building
 
-**Corrections Commissary Platform @ CityTeleCoin**  
-A multi-client, multi-tenant commissary platform for correctional facilities — four React/Next.js frontends (admin dashboard, inmate kiosk, visitation kiosk, mobile public portal) on a shared TypeScript monorepo, backed by a C# .NET 9 REST API. Serving as both technical lead and project manager, owning sprint planning, Jira backlog, PR reviews, Jenkins CI/CD, and cross-team delivery.
+**Corrections Facility Management Platform @ CityTeleCoin**  
+An end-to-end platform for running correctional facilities, multi-tenant across facilities and agencies:
+
+- **Inmate & facility administration** — intake and release, housing, classifications, restrictions, role-based staff access scoped by facility
+- **Trust accounting & money movement** — double-entry ledger, deposits (card, ACH, online, and cash at lobby and booking kiosks), bond payments, withdrawals, refunds, debts and fees, bank reconciliation, unclaimed property, audit history
+- **Inventory & fulfillment** — product catalog and pricing, warehouse inventory, order picking and fulfillment, point of sale
+- **Commissary for inmates and the public** — inmate kiosk ordering, visitation kiosk, and a mobile public portal for families to deposit funds and order
+- **Reporting** — operational and financial reports for facility staff and accounting
+
+Four React/Next.js frontends on a shared TypeScript monorepo, backed by a C# .NET 9 REST API and PostgreSQL. Serving as both technical lead and project manager, owning sprint planning, Jira backlog, PR reviews, Jenkins CI/CD, and cross-team delivery.
 
 ---
 
@@ -68,7 +76,7 @@ Git · Bitbucket · Jira · AWS
 
 ## 📌 Currently
 
-- 🔭 Leading development on a corrections commissary platform approaching production launch
+- 🔭 Leading development on a corrections facility management platform approaching production launch
 - 🌱 Building with Python and FastAPI; deepening expertise in Kubernetes and cloud-native architecture
 - 👀 Open to full-stack and backend roles, on-site in Shreveport–Bossier or remote
 
