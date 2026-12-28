@@ -1,6 +1,6 @@
 # Hey, I'm Brian Hopper 👋
 
-**Full-Stack Software Engineer** | Next.js · TypeScript · React · C# (.NET) | Open to Remote
+**Full-Stack Software Engineer** | PostgreSQL · C# (.NET) · TypeScript · Python | Shreveport–Bossier, LA · On-site or Remote
 
 I build production-grade web applications with a background that spans software engineering, healthcare operations, and Lean Six Sigma process improvement. That cross-disciplinary mix gives me an edge in regulated, data-driven, and enterprise environments where engineering and domain expertise need to work together.
 
@@ -10,6 +10,16 @@ I build production-grade web applications with a background that spans software 
 
 **Corrections Commissary Platform @ CityTeleCoin**  
 A multi-client, multi-tenant commissary platform for correctional facilities — four React/Next.js frontends (admin dashboard, inmate kiosk, visitation kiosk, mobile public portal) on a shared TypeScript monorepo, backed by a C# .NET 9 REST API. Serving as both technical lead and project manager, owning sprint planning, Jira backlog, PR reviews, Jenkins CI/CD, and cross-team delivery.
+
+---
+
+## 📂 Featured Projects
+
+**[aircraft-inspection-log](https://github.com/GrassHopper12345/aircraft-inspection-log)** — Python · FastAPI · PostgreSQL  
+Inspection records kept the way regulated maintenance records need to be: records are voided with a reason, never edited or deleted; every change writes an audit entry; the database itself enforces the rules and refuses to rewrite history. Includes a legacy CSV import that cleans messy spreadsheet data and reconciles every row against the source file. Alembic migrations, pytest against real PostgreSQL, Docker, GitHub Actions CI.
+
+**[Lab-Reference-Flag-API](https://github.com/GrassHopper12345/Lab-Reference-Flag-API)** — C# · .NET 9  
+REST API that checks lab results against reference ranges, adjusted for age and sex, and flags low, high and critical values with clinical context. EF Core migrations, Swagger docs, tests, Docker.
 
 ---
 
@@ -25,6 +35,7 @@ PrimeReact · Tailwind CSS · React Hook Form · Vite · Axios
 ```
 C# · .NET 9 · REST APIs · OpenAPI/Swagger · Entity Framework Core
 PostgreSQL · Redis · Hangfire · Node.js · SQL
+Python · FastAPI · SQLAlchemy · Alembic
 ```
 
 **DevOps & Tooling**
@@ -49,7 +60,7 @@ Git · Bitbucket · Jira · AWS
 
 ## 🚀 Portfolio & Contact
 
-- 🌐 **Portfolio:** [brianhopperdev.com](brianhopperdev.com)
+- 🌐 **Portfolio:** [brianhopperdev.com](https://brianhopperdev.com)
 - 💼 **LinkedIn:** [linkedin.com/in/mrhopper](https://linkedin.com/in/mrhopper)
 - 📧 **Email:** brian.hopper@live.com
 
@@ -58,8 +69,8 @@ Git · Bitbucket · Jira · AWS
 ## 📌 Currently
 
 - 🔭 Leading development on a corrections commissary platform approaching production launch
-- 🌱 Deepening expertise in Kubernetes, distributed systems, and cloud-native architecture
-- 👀 Open to remote full-stack or frontend-focused engineering roles
+- 🌱 Building with Python and FastAPI; deepening expertise in Kubernetes and cloud-native architecture
+- 👀 Open to full-stack and backend roles, on-site in Shreveport–Bossier or remote
 
 ---
 
